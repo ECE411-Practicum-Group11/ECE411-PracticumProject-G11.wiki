@@ -1,4 +1,0 @@
-## Schematic stuff
-
-
-## Board Layout
